@@ -6,7 +6,7 @@
 
 - 實驗說明：【補上一兩句說明】
 - 檔案與圖表：【補上檔案連結】
-- 與 AI 的對話紀錄：【貼上連結】
+- 與 AI 的對話紀錄：【(https://claude.ai/chat/8b1b0c86-6218-3a36-abfd-b6bcba0360b4)】
 
 ## 任務 B：男女自評的 AI 使用能力是否不同？
 
@@ -33,7 +33,7 @@
 
 - [短報告（PDF）](report.pdf)
 - [R 程式](ai_gender_ttest.R)
-- 與 AI 的對話紀錄：【貼上連結】
+- 與 AI 的對話紀錄：【(https://claude.ai/chat/e4cf1e4e-7b98-3abb-a32d-871eb301370d)】
 
 ### 資料說明
 
