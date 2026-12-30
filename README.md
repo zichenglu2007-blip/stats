@@ -15,7 +15,7 @@
 - 模擬資料：[每次擲骰點數](simulated_rolls.csv)、[每組平均](simulated_means.csv)、[結果摘要](summary.csv)
 - 直方圖：[每組 1 次](hist_n1.png)、[每組 5 次](hist_n5.png)、[每組 30 次](hist_n30.png)
 - [問題回答](123.pdf)
-- [與 AI 的對話紀錄](任務A的分享連結)
+- [與 AI 的對話紀錄](https://claude.ai/share/8f3ad0f1-da84-4204-9e0c-78d8c5ac17ab)
 
 ## 任務 B：男女自評的 AI 使用能力是否不同？
 
@@ -42,7 +42,7 @@
 
 - [短報告（PDF）](report.pdf)
 - [R 程式](ai_gender_ttest.R)
-- [與 AI 的對話紀錄](任務B的分享連結)
+- [與 AI 的對話紀錄](https://claude.ai/share/a9330f8c-a6da-492a-8bef-e1c41f59b064)
 ### 資料說明
 
 問卷資料只限課程使用，所以這裡不提供資料檔或任何個別作答，只公開彙整結果、程式和報告。
